@@ -1,0 +1,262 @@
+.my-account-page {
+    min-height: 80vh;
+    padding: 60px 24px 85px;
+    background: #faf8f5;
+    color: #30271f;
+}
+
+.my-account-container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.my-account-heading {
+    margin-bottom: 30px;
+}
+
+.my-account-eyebrow {
+    color: #a88a6d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.my-account-heading h1 {
+    margin: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.my-account-heading p {
+    color: #8b8178;
+    font-size: 14px;
+}
+
+.my-account-profile-card,
+.my-account-links {
+    margin-bottom: 25px;
+    overflow: hidden;
+    border: 1px solid #eadfd5;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.my-account-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    background: #fdfbf9;
+    border-bottom: 1px solid #eee5dd;
+}
+
+.my-account-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #eee4d9;
+    color: #80664e;
+}
+
+.my-account-profile-top span {
+    color: #a88a6d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.my-account-profile-top h2 {
+    margin: 7px 0;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.my-account-profile-top p {
+    margin: 0;
+    color: #8b8178;
+    font-size: 13px;
+}
+
+.my-account-information {
+    padding: 27px 30px;
+}
+
+.my-account-information h3,
+.my-account-links h3 {
+    margin: 0 0 22px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.my-account-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.my-account-info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.my-account-info-icon,
+.my-account-link-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 7px;
+    background: #f6f1eb;
+    color: #987b5e;
+}
+
+.my-account-info-item div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.my-account-info-item span {
+    color: #9a8b7e;
+    font-size: 11px;
+}
+
+.my-account-info-item strong {
+    overflow-wrap: anywhere;
+    color: #3c3027;
+    font-size: 13px;
+}
+
+.my-account-links {
+    padding: 27px 30px;
+}
+
+.my-account-link-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-top: 1px solid #eee8e1;
+    color: #30271f;
+    text-decoration: none;
+}
+
+.my-account-link-card>div:nth-child(2) {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.my-account-link-card strong {
+    font-size: 14px;
+}
+
+.my-account-link-card span {
+    color: #8b8178;
+    font-size: 12px;
+}
+
+.my-account-link-card>svg {
+    color: #9a826b;
+}
+
+.my-account-link-card:hover strong {
+    color: #a17b52;
+}
+
+.my-account-logout-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 20px;
+    border: 1px solid #e6caca;
+    border-radius: 5px;
+    background: #fff;
+    color: #ad5555;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.my-account-logout-button:hover {
+    background: #fff1f1;
+}
+
+.my-account-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 55vh;
+    gap: 15px;
+    text-align: center;
+    color: #8b7967;
+}
+
+.my-account-empty h2 {
+    margin: 0;
+    color: #30271f;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.my-account-empty p {
+    color: #8b8178;
+    font-size: 14px;
+}
+
+.my-account-primary-button {
+    padding: 12px 22px;
+    border-radius: 5px;
+    background: #5b4432;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.my-account-primary-button:hover {
+    background: #433021;
+}
+
+@media (max-width: 600px) {
+    .my-account-page {
+        padding: 40px 16px 60px;
+    }
+
+    .my-account-heading h1 {
+        font-size: 31px;
+    }
+
+    .my-account-profile-top,
+    .my-account-information,
+    .my-account-links {
+        padding: 20px;
+    }
+
+    .my-account-info-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .my-account-avatar {
+        width: 60px;
+        height: 60px;
+    }
+
+    .my-account-profile-top h2 {
+        font-size: 21px;
+    }
+}

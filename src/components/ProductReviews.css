@@ -1,0 +1,121 @@
+.product-reviews-section {
+    width: 100%;
+    margin-top: 35px;
+    padding: 25px 0;
+    border-top: 1px solid #e8e8e8;
+}
+
+.product-reviews-heading h2 {
+    margin: 0 0 7px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+.product-reviews-heading p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+.product-reviews-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 22px 0;
+    padding: 18px;
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.product-reviews-average {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product-reviews-average strong {
+    font-size: 28px;
+    color: #222;
+}
+
+.product-reviews-average>span:last-child {
+    font-size: 13px;
+    color: #777;
+}
+
+.product-review-stars {
+    color: #e5a000;
+    font-size: 18px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.product-review-disclaimer,
+.product-review-source {
+    color: #777;
+    font-size: 12px;
+}
+
+.product-reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product-review-card {
+    padding: 18px;
+    border: 1px solid #e9e9e9;
+    border-radius: 8px;
+}
+
+.product-review-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.product-review-card-header h3 {
+    margin: 0 0 6px;
+    color: #222;
+    font-size: 16px;
+}
+
+.product-review-card-header p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+}
+
+.product-review-text {
+    margin: 16px 0 12px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.product-reviews-message,
+.product-reviews-error {
+    padding: 20px;
+    color: #777;
+    text-align: center;
+}
+
+.product-reviews-error {
+    color: #c62828;
+}
+
+@media (max-width: 600px) {
+    .product-reviews-summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .product-review-card-header {
+        flex-direction: column;
+    }
+}

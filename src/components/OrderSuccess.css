@@ -1,0 +1,282 @@
+
+/* =========================
+   ESSENCE ORDER SUCCESS
+========================= */
+
+.essence-order-success-page {
+  min-height: 100vh;
+  padding: 60px 20px 80px;
+  background: #fbf9f6;
+  color: #302923;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.essence-order-success-container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Success icon */
+
+.essence-success-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  border: 1px solid #b9a18b;
+  border-radius: 50%;
+  background: #f1e9df;
+  color: #71543d;
+  font-family: Arial, sans-serif;
+  font-size: 34px;
+}
+
+.essence-success-icon span {
+  line-height: 1;
+}
+
+/* Heading */
+
+.essence-success-eyebrow {
+  margin: 0 0 14px;
+  color: #927c68;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+}
+
+.essence-order-success-container > h1 {
+  margin: 0;
+  color: #302923;
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.essence-success-message {
+  max-width: 480px;
+  margin: 18px auto 35px;
+  color: #817369;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Cards */
+
+.essence-success-card {
+  margin-bottom: 20px;
+  padding: 28px 30px;
+  border: 1px solid #e8e0d8;
+  background: #fffdfa;
+  text-align: left;
+}
+
+.essence-success-card h2 {
+  margin: 0 0 22px;
+  color: #302923;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.essence-success-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.essence-success-card-heading h2 {
+  margin: 0;
+}
+
+.essence-order-status {
+  padding: 7px 12px;
+  background: #f1e9df;
+  color: #71543d;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* Order detail rows */
+
+.essence-order-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee7e0;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.essence-order-detail-row:last-child {
+  border-bottom: none;
+}
+
+.essence-order-detail-row > span {
+  color: #817369;
+}
+
+.essence-order-detail-row strong {
+  color: #302923;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.essence-order-total {
+  margin-top: 5px;
+  padding-top: 20px;
+  border-top: 1px solid #ded5cc;
+  font-size: 15px;
+}
+
+.essence-order-total strong {
+  color: #71543d;
+  font-size: 18px;
+}
+
+/* Address */
+
+.essence-success-address {
+  color: #6f6258;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.essence-success-address strong {
+  color: #302923;
+}
+
+.essence-success-address p {
+  margin: 3px 0;
+}
+
+/* Ordered items */
+
+.essence-success-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.essence-success-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee7e0;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.essence-success-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.essence-success-item strong {
+  color: #302923;
+  font-weight: 500;
+}
+
+.essence-success-item p {
+  margin: 7px 0 0;
+  color: #817369;
+  font-size: 12px;
+}
+
+.essence-success-item > span {
+  color: #302923;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Buttons */
+
+.essence-success-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.essence-success-primary,
+.essence-success-secondary {
+  min-height: 48px;
+  padding: 14px 24px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.essence-success-primary {
+  border: 1px solid #49372a;
+  background: #49372a;
+  color: #fffaf5;
+}
+
+.essence-success-primary:hover {
+  background: #fbf9f6;
+  color: #49372a;
+}
+
+.essence-success-secondary {
+  border: 1px solid #d8cec4;
+  background: transparent;
+  color: #49372a;
+}
+
+.essence-success-secondary:hover {
+  background: #f1e9df;
+}
+
+/* Footer */
+
+.essence-success-footer {
+  margin: 35px 0 0;
+  color: #a09286;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+/* Responsive */
+
+@media (max-width: 520px) {
+  .essence-order-success-page {
+    padding: 40px 15px 60px;
+  }
+
+  .essence-success-card {
+    padding: 22px 18px;
+  }
+
+  .essence-order-detail-row {
+    align-items: flex-start;
+    font-size: 12px;
+  }
+
+  .essence-success-actions {
+    flex-direction: column;
+  }
+
+  .essence-success-primary,
+  .essence-success-secondary {
+    width: 100%;
+  }
+}

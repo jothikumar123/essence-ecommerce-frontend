@@ -1,0 +1,225 @@
+.featured-categories {
+    background: #FFFFFF;
+}
+
+.categories-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.categories-eyebrow {
+    margin-bottom: 16px;
+    color: var(--color-muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+}
+
+.categories-heading .section-heading span {
+    color: #A1A1AA;
+    font-style: italic;
+}
+
+.categories-view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.categories-view-all svg {
+    transition: transform 0.3s ease;
+}
+
+.categories-view-all:hover svg {
+    transform: translate(3px, -3px);
+}
+
+/* Grid */
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px 24px;
+}
+
+.category-card {
+    display: block;
+    min-width: 0;
+}
+
+.category-card-large {
+    grid-column: span 2;
+}
+
+.category-image-wrap {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+    background: #F1F0EC;
+}
+
+.category-card-large .category-image-wrap {
+    height: 440px;
+}
+
+.category-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.category-card:hover .category-image {
+    transform: scale(1.055);
+}
+
+.category-image-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+            rgba(0, 0, 0, 0.12) 0%,
+            transparent 35%,
+            rgba(0, 0, 0, 0.18) 100%);
+    pointer-events: none;
+}
+
+.category-number {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #FFFFFF;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+}
+
+.category-arrow {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: var(--color-text);
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.category-card:hover .category-arrow {
+    background: var(--color-accent);
+    color: #FFFFFF;
+    transform: rotate(45deg);
+}
+
+/* Card information */
+
+.category-info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 18px;
+}
+
+.category-info h3 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+}
+
+.category-info p {
+    margin-top: 7px;
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.category-count {
+    padding-top: 6px;
+    color: var(--color-muted);
+    font-size: 10px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 20px;
+    }
+
+    .category-card-large {
+        grid-column: span 2;
+    }
+
+    .category-image-wrap,
+    .category-card-large .category-image-wrap {
+        height: 380px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+    .categories-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .category-card-large {
+        grid-column: span 1;
+    }
+
+    .category-image-wrap,
+    .category-card-large .category-image-wrap {
+        height: 420px;
+    }
+
+    .category-info h3 {
+        font-size: 21px;
+    }
+
+    .category-count {
+        font-size: 9px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 400px) {
+
+    .category-image-wrap,
+    .category-card-large .category-image-wrap {
+        height: 340px;
+    }
+
+    .category-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .category-count {
+        padding-top: 0;
+        text-align: left;
+    }
+}

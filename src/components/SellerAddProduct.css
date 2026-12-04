@@ -1,0 +1,225 @@
+.seller-add-page {
+    min-height: 100vh;
+    padding: 40px 0 80px;
+    background: #f8f6f1;
+    color: #292821;
+}
+
+.seller-add-container {
+    width: min(950px, calc(100% - 36px));
+    margin: auto;
+}
+
+.seller-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #655d51;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.seller-add-heading {
+    margin-bottom: 30px;
+}
+
+.seller-add-heading p {
+    color: #8a8175;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.seller-add-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 5vw, 45px);
+    font-weight: 400;
+}
+
+.seller-add-heading span {
+    display: block;
+    color: #81796f;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.seller-add-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.seller-form-section {
+    padding: 28px;
+    background: white;
+    border: 1px solid #e5e0d7;
+}
+
+.seller-form-section h2 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.seller-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.seller-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.seller-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.seller-field label,
+.seller-extra-images-heading label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.seller-field input,
+.seller-field select,
+.seller-field textarea,
+.seller-image-input-row input {
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 13px;
+    border: 1px solid #ded8ce;
+    border-radius: 0;
+    background: white;
+    color: #292821;
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.seller-field textarea {
+    resize: vertical;
+}
+
+.seller-field input:focus,
+.seller-field select:focus,
+.seller-field textarea:focus,
+.seller-image-input-row input:focus {
+    border-color: #81745f;
+}
+
+.seller-field small {
+    color: #81796f;
+    font-size: 11px;
+}
+
+.seller-image-preview {
+    width: 130px;
+    height: 130px;
+    margin-top: 16px;
+    border: 1px solid #e5e0d7;
+    background: #faf9f6;
+    padding: 8px;
+}
+
+.seller-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.seller-extra-images-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 28px 0 14px;
+}
+
+.seller-extra-images-heading button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    background: transparent;
+    color: #655d51;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.seller-extra-images-heading button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.seller-image-input-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #81796f;
+}
+
+.seller-image-input-row input {
+    flex: 1;
+}
+
+.seller-image-input-row button {
+    border: 0;
+    background: transparent;
+    color: #a33a32;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.seller-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.seller-cancel-button,
+.seller-submit-button {
+    min-height: 45px;
+    padding: 0 23px;
+    border: 1px solid #292821;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.seller-cancel-button {
+    color: #292821;
+    background: white;
+}
+
+.seller-submit-button {
+    color: white;
+    background: #292821;
+}
+
+.seller-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+    .seller-form-section {
+        padding: 20px;
+    }
+
+    .seller-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seller-field.full-width {
+        grid-column: auto;
+    }
+
+    .seller-form-actions button {
+        flex: 1;
+    }
+}

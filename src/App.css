@@ -1,0 +1,33 @@
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+::selection {
+  color: #FFFFFF;
+  background: #111827;
+}
+
+button {
+  border: none;
+  background: none;
+}
+
+button,
+a,
+input {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    opacity 0.25s ease;
+}

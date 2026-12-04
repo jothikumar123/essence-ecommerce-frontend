@@ -1,0 +1,54 @@
+.brand-promise {
+    background: #f1f0ec;
+    padding: 42px 0;
+}
+
+.brand-promise-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.promise-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.promise-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #18181b;
+    flex-shrink: 0;
+}
+
+.promise-content h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.promise-content p {
+    font-size: 12px;
+    color: #71717a;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .brand-promise-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-promise {
+        padding: 30px 0;
+    }
+
+    .brand-promise-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}

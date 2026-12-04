@@ -1,0 +1,409 @@
+/* ================================
+   ESSENCE - Best Sellers
+================================ */
+
+.best-sellers-section {
+    width: 100%;
+    padding: 70px 0;
+    background-color: #ffffff;
+}
+
+.best-sellers-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ---------- Heading ---------- */
+
+.best-sellers-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.best-sellers-eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #8a5b45;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.best-sellers-heading h2 {
+    margin: 0;
+    color: #25211e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.best-sellers-subtitle {
+    margin: 12px 0 0;
+    color: #77716c;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.best-sellers-view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 5px;
+    color: #8a5b45;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.best-sellers-view-all:hover {
+    color: #5f3829;
+}
+
+/* ---------- Product Grid ---------- */
+
+.best-sellers-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/* ---------- Product Card ---------- */
+
+.best-seller-card {
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #eee9e5;
+    border-radius: 4px;
+    overflow: hidden;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.best-seller-card:hover {
+    transform: translateY(-5px);
+    border-color: #e3d5cb;
+    box-shadow: 0 12px 30px rgba(50, 35, 25, 0.08);
+}
+
+/* ---------- Product Image ---------- */
+
+.best-seller-image-link {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background-color: #f6f3f0;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.best-seller-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.best-seller-card:hover .best-seller-image {
+    transform: scale(1.05);
+}
+
+.best-seller-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    color: #9b8d82;
+    background: linear-gradient(135deg, #f5f0eb, #e9dfd6);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    text-align: center;
+}
+
+/* ---------- Discount Badge ---------- */
+
+.best-seller-discount {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    padding: 6px 10px;
+    color: #ffffff;
+    background-color: #8a5b45;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* ---------- Product Information ---------- */
+
+.best-seller-info {
+    padding: 18px 17px 20px;
+}
+
+.best-seller-category {
+    display: block;
+    margin-bottom: 8px;
+    color: #9a8b80;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.best-seller-name {
+    display: -webkit-box;
+    min-height: 42px;
+    margin: 0 0 10px;
+    overflow: hidden;
+    color: #28231f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-decoration: none;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.best-seller-name:hover {
+    color: #8a5b45;
+}
+
+/* ---------- Rating ---------- */
+
+.best-seller-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 13px;
+    color: #a58a55;
+    font-size: 12px;
+}
+
+.best-seller-rating span {
+    color: #77716c;
+    font-size: 12px;
+}
+
+/* ---------- Price ---------- */
+
+.best-seller-price {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 16px;
+}
+
+.best-seller-price strong {
+    color: #28231f;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.best-seller-price del {
+    color: #a49b94;
+    font-size: 13px;
+}
+
+/* ---------- Add to Bag Button ---------- */
+
+.best-seller-add-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 14px;
+    border: 1px solid #8a5b45;
+    border-radius: 2px;
+    color: #8a5b45;
+    background-color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.best-seller-add-button:hover {
+    color: #ffffff;
+    background-color: #8a5b45;
+    border-color: #8a5b45;
+}
+
+.best-seller-add-button:disabled {
+    color: #99918b;
+    background-color: #f3f0ed;
+    border-color: #e5dfda;
+    cursor: not-allowed;
+}
+
+/* ---------- Loading / Error / Empty States ---------- */
+
+.best-sellers-message {
+    grid-column: 1 / -1;
+    padding: 45px 20px;
+    color: #77716c;
+    font-size: 14px;
+    text-align: center;
+}
+
+.best-sellers-message.error {
+    color: #b34235;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1024px) {
+    .best-sellers-container {
+        padding: 0 28px;
+    }
+
+    .best-sellers-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .best-sellers-heading h2 {
+        font-size: 34px;
+    }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+    .best-sellers-section {
+        padding: 50px 0;
+    }
+
+    .best-sellers-container {
+        padding: 0 20px;
+    }
+
+    .best-sellers-heading {
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .best-sellers-heading h2 {
+        font-size: 30px;
+    }
+
+    .best-sellers-subtitle {
+        font-size: 13px;
+    }
+
+    .best-sellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .best-seller-info {
+        padding: 14px 12px 15px;
+    }
+
+    .best-seller-name {
+        min-height: 40px;
+        font-size: 15px;
+    }
+
+    .best-seller-price strong {
+        font-size: 14px;
+    }
+
+    .best-seller-add-button {
+        min-height: 38px;
+        padding: 8px;
+        font-size: 10px;
+    }
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 480px) {
+    .best-sellers-section {
+        padding: 40px 0;
+    }
+
+    .best-sellers-container {
+        padding: 0 14px;
+    }
+
+    .best-sellers-heading {
+        gap: 12px;
+    }
+
+    .best-sellers-heading h2 {
+        font-size: 26px;
+    }
+
+    .best-sellers-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.8px;
+    }
+
+    .best-sellers-subtitle {
+        font-size: 12px;
+    }
+
+    .best-sellers-view-all {
+        gap: 4px;
+        font-size: 11px;
+    }
+
+    .best-sellers-grid {
+        gap: 12px;
+    }
+
+    .best-seller-discount {
+        top: 8px;
+        left: 8px;
+        padding: 5px 7px;
+        font-size: 9px;
+    }
+
+    .best-seller-category {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+
+    .best-seller-name {
+        font-size: 14px;
+    }
+
+    .best-seller-price {
+        gap: 6px;
+    }
+
+    .best-seller-price del {
+        font-size: 11px;
+    }
+
+    .best-seller-add-button {
+        gap: 5px;
+        font-size: 9px;
+        letter-spacing: 0.4px;
+    }
+}

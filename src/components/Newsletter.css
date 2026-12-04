@@ -1,0 +1,89 @@
+.newsletter {
+    background: #18181b;
+    color: #faf9f6;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.newsletter-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+    color: #a1a1aa;
+}
+
+.newsletter h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.newsletter h2 span {
+    font-style: italic;
+    color: #d6d3d1;
+}
+
+.newsletter-description {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 450px;
+    margin: 0 auto;
+    border-bottom: 1px solid #71717a;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 16px 5px;
+    color: #faf9f6;
+    font-size: 14px;
+}
+
+.newsletter-form input::placeholder {
+    color: #a1a1aa;
+}
+
+.newsletter-form button {
+    border: none;
+    background: transparent;
+    color: #faf9f6;
+    cursor: pointer;
+    padding: 12px;
+    transition: transform 0.2s ease;
+}
+
+.newsletter-form button:hover {
+    transform: translateX(5px);
+}
+
+.newsletter-note {
+    font-size: 11px;
+    color: #71717a;
+    margin-top: 18px;
+}
+
+@media (max-width: 480px) {
+    .newsletter {
+        padding: 65px 20px;
+    }
+
+    .newsletter-description {
+        font-size: 13px;
+    }
+}
